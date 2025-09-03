@@ -9,11 +9,11 @@ import UgcGallery from "./components/UgcGallery";
 
 function App() {
   //Instance ID
-  let InstanceId_Widget = "1029936";
-  let InstanceId_QA = "1063106";
-  let InstanceId_SEO = "";
+  let InstanceId_Widget = "";
+  let InstanceId_QA = "";
+  let InstanceId_SEO = "1205356";
   let InstanceId_Carousel = "";
-  let InstanceId_StarRating = "";
+  let InstanceId_StarRating = "1153870";
   let InstanceId_PromotedProd = "";
   let InstanceId_UgcGallery = "";
   let InstanceId_ReviewsTab = "";
@@ -85,7 +85,7 @@ function App() {
 
           <StarRating
             instanceid={InstanceId_StarRating}
-            productid={ProductId}
+            productid="SMCCR2450-2"
             active="false"
             heading="Star Rating"
             clipboardheading={ClipBoardHeading}
